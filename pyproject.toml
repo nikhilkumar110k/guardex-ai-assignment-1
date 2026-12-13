@@ -1,0 +1,14 @@
+[project]
+name = "guardex-ai-assignment-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "av>=19.1.0",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "scipy>=1.18.1",
+    "streamlit>=1.68.0",
+    "streamlit-webrtc>=0.79.1",
+]
